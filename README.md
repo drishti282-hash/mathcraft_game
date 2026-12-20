@@ -1,8 +1,8 @@
 ﻿# hackprep
-
+this is an exciting way to learn math via the famous and favourable minecraft game 
  
  this is edtech platform made by us 
- members of our team were 
+  the members of our team were 
  {
     Kavya Trivedi ,
     Kavya Chheda ,
